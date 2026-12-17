@@ -1,0 +1,24 @@
+# Python — fichiers temporaires
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter — sauvegardes automatiques
+.ipynb_checkpoints/
+
+# Environnements Python locaux
+.venv/
+venv/
+env/
+
+# Fichiers de configuration privés
+.env
+
+# Tests et caches
+.pytest_cache/
+.mypy_cache/
+
+# Fichiers temporaires
+*.log
+.DS_Store
+Thumbs.db
